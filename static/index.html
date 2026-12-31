@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F4EFE5">
+  <meta name="description" content="Jelujur adalah studio pola baju sederhana: buat pola dari templat, atur ukurannya, dan simpan daftar pola Anda.">
+  <title>Jelujur — Studio Pola Baju</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/pjs-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten</a>
+  <div id="app">
+    <div class="boot" role="status">
+      <span class="spinner" aria-hidden="true"></span>
+      <p>Menyiapkan meja kerja...</p>
+    </div>
+  </div>
+  <div id="toastRegion" class="toast-region" aria-live="polite" aria-atomic="false"></div>
+  <div id="modalRoot" class="modal-root" hidden></div>
+  <noscript>
+    <div class="noscript">Jelujur membutuhkan JavaScript. Aktifkan JavaScript di peramban Anda, lalu muat ulang halaman ini.</div>
+  </noscript>
+  <script src="/app.js" defer></script>
+</body>
+</html>
