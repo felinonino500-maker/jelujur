@@ -1,0 +1,8 @@
+# Data pola yang dibuat pengguna
+/data/
+
+# Berkas build lokal
+/jelujur
+
+# Sistem
+.DS_Store
